@@ -1,0 +1,1 @@
+Sadaļa par LinuxCNC programmatūru.
